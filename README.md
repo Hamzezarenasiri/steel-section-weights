@@ -61,4 +61,4 @@ Found a wrong number? Open an issue with the row and your source.
 ## Licence
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT. See [LICENSE](LICENSE).
-Maintained by [SteelERP](https://steelerp.ir), software for steel structure fabricators.
+Maintained by [SteelERP](https://steelerp.ir/tables/), software for steel structure fabricators.
