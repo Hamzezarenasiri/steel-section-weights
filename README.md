@@ -1,7 +1,7 @@
 # Steel section weights: IPE, HEA, HEB, HEM, UPN, angle, rebar, box, pipe, flat, plate
 
 Open tables of steel section dimensions and weight per metre in CSV, JSON and Excel, with Persian market names.
-441 rows, density 7850 kg/m³, one automatic test per claim below.
+441 rows, density 7850 kg/m³, with automatic tests for the computed weights.
 
 <div dir="rtl">
 
