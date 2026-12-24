@@ -1,0 +1,140 @@
+{
+ "family": "plate",
+ "name_fa": "ورق",
+ "standard": "thickness x 7850",
+ "density_kg_m3": 7850,
+ "rows": [
+  {
+   "designation": "PL 0.5",
+   "market_name_fa": "ورق 0.5 میل",
+   "t_mm": 0.5,
+   "kg_per_m2": 3.925
+  },
+  {
+   "designation": "PL 0.6",
+   "market_name_fa": "ورق 0.6 میل",
+   "t_mm": 0.6,
+   "kg_per_m2": 4.71
+  },
+  {
+   "designation": "PL 0.7",
+   "market_name_fa": "ورق 0.7 میل",
+   "t_mm": 0.7,
+   "kg_per_m2": 5.495
+  },
+  {
+   "designation": "PL 0.8",
+   "market_name_fa": "ورق 0.8 میل",
+   "t_mm": 0.8,
+   "kg_per_m2": 6.28
+  },
+  {
+   "designation": "PL 1",
+   "market_name_fa": "ورق 1 میل",
+   "t_mm": 1,
+   "kg_per_m2": 7.85
+  },
+  {
+   "designation": "PL 1.25",
+   "market_name_fa": "ورق 1.25 میل",
+   "t_mm": 1.25,
+   "kg_per_m2": 9.813
+  },
+  {
+   "designation": "PL 1.5",
+   "market_name_fa": "ورق 1.5 میل",
+   "t_mm": 1.5,
+   "kg_per_m2": 11.775
+  },
+  {
+   "designation": "PL 2",
+   "market_name_fa": "ورق 2 میل",
+   "t_mm": 2,
+   "kg_per_m2": 15.7
+  },
+  {
+   "designation": "PL 2.5",
+   "market_name_fa": "ورق 2.5 میل",
+   "t_mm": 2.5,
+   "kg_per_m2": 19.625
+  },
+  {
+   "designation": "PL 3",
+   "market_name_fa": "ورق 3 میل",
+   "t_mm": 3,
+   "kg_per_m2": 23.55
+  },
+  {
+   "designation": "PL 4",
+   "market_name_fa": "ورق 4 میل",
+   "t_mm": 4,
+   "kg_per_m2": 31.4
+  },
+  {
+   "designation": "PL 5",
+   "market_name_fa": "ورق 5 میل",
+   "t_mm": 5,
+   "kg_per_m2": 39.25
+  },
+  {
+   "designation": "PL 6",
+   "market_name_fa": "ورق 6 میل",
+   "t_mm": 6,
+   "kg_per_m2": 47.1
+  },
+  {
+   "designation": "PL 8",
+   "market_name_fa": "ورق 8 میل",
+   "t_mm": 8,
+   "kg_per_m2": 62.8
+  },
+  {
+   "designation": "PL 10",
+   "market_name_fa": "ورق 10 میل",
+   "t_mm": 10,
+   "kg_per_m2": 78.5
+  },
+  {
+   "designation": "PL 12",
+   "market_name_fa": "ورق 12 میل",
+   "t_mm": 12,
+   "kg_per_m2": 94.2
+  },
+  {
+   "designation": "PL 15",
+   "market_name_fa": "ورق 15 میل",
+   "t_mm": 15,
+   "kg_per_m2": 117.75
+  },
+  {
+   "designation": "PL 20",
+   "market_name_fa": "ورق 20 میل",
+   "t_mm": 20,
+   "kg_per_m2": 157
+  },
+  {
+   "designation": "PL 25",
+   "market_name_fa": "ورق 25 میل",
+   "t_mm": 25,
+   "kg_per_m2": 196.25
+  },
+  {
+   "designation": "PL 30",
+   "market_name_fa": "ورق 30 میل",
+   "t_mm": 30,
+   "kg_per_m2": 235.5
+  },
+  {
+   "designation": "PL 40",
+   "market_name_fa": "ورق 40 میل",
+   "t_mm": 40,
+   "kg_per_m2": 314
+  },
+  {
+   "designation": "PL 50",
+   "market_name_fa": "ورق 50 میل",
+   "t_mm": 50,
+   "kg_per_m2": 392.5
+  }
+ ]
+}

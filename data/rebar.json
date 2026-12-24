@@ -1,0 +1,92 @@
+{
+ "family": "rebar",
+ "name_fa": "میلگرد",
+ "standard": "EN 10080 nominal sizes",
+ "density_kg_m3": 7850,
+ "rows": [
+  {
+   "designation": "D6",
+   "market_name_fa": "میلگرد 6",
+   "area_cm2": 0.2827,
+   "kg_per_m": 0.222
+  },
+  {
+   "designation": "D8",
+   "market_name_fa": "میلگرد 8",
+   "area_cm2": 0.5027,
+   "kg_per_m": 0.395
+  },
+  {
+   "designation": "D10",
+   "market_name_fa": "میلگرد 10",
+   "area_cm2": 0.7854,
+   "kg_per_m": 0.617
+  },
+  {
+   "designation": "D12",
+   "market_name_fa": "میلگرد 12",
+   "area_cm2": 1.131,
+   "kg_per_m": 0.888
+  },
+  {
+   "designation": "D14",
+   "market_name_fa": "میلگرد 14",
+   "area_cm2": 1.5394,
+   "kg_per_m": 1.208
+  },
+  {
+   "designation": "D16",
+   "market_name_fa": "میلگرد 16",
+   "area_cm2": 2.0106,
+   "kg_per_m": 1.578
+  },
+  {
+   "designation": "D18",
+   "market_name_fa": "میلگرد 18",
+   "area_cm2": 2.5447,
+   "kg_per_m": 1.998
+  },
+  {
+   "designation": "D20",
+   "market_name_fa": "میلگرد 20",
+   "area_cm2": 3.1416,
+   "kg_per_m": 2.466
+  },
+  {
+   "designation": "D22",
+   "market_name_fa": "میلگرد 22",
+   "area_cm2": 3.8013,
+   "kg_per_m": 2.984
+  },
+  {
+   "designation": "D25",
+   "market_name_fa": "میلگرد 25",
+   "area_cm2": 4.9087,
+   "kg_per_m": 3.853
+  },
+  {
+   "designation": "D28",
+   "market_name_fa": "میلگرد 28",
+   "area_cm2": 6.1575,
+   "kg_per_m": 4.834
+  },
+  {
+   "designation": "D32",
+   "market_name_fa": "میلگرد 32",
+   "area_cm2": 8.0425,
+   "kg_per_m": 6.313
+  },
+  {
+   "designation": "D36",
+   "market_name_fa": "میلگرد 36",
+   "area_cm2": 10.1788,
+   "kg_per_m": 7.99
+  },
+  {
+   "designation": "D40",
+   "market_name_fa": "میلگرد 40",
+   "area_cm2": 12.5664,
+   "kg_per_m": 9.865
+  }
+ ]
+}

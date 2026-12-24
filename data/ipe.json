@@ -1,0 +1,206 @@
+{
+ "family": "ipe",
+ "name_fa": "تیرآهن IPE",
+ "standard": "EN 10365:2017",
+ "density_kg_m3": 7850,
+ "rows": [
+  {
+   "designation": "IPE 80",
+   "market_name_fa": "تیرآهن 8",
+   "h_mm": 80,
+   "b_mm": 46,
+   "tw_mm": 3.8,
+   "tf_mm": 5.2,
+   "r_mm": 5,
+   "area_cm2": 7.6,
+   "kg_per_m": 6
+  },
+  {
+   "designation": "IPE 100",
+   "market_name_fa": "تیرآهن 10",
+   "h_mm": 100,
+   "b_mm": 55,
+   "tw_mm": 4.1,
+   "tf_mm": 5.7,
+   "r_mm": 7,
+   "area_cm2": 10.3,
+   "kg_per_m": 8.1
+  },
+  {
+   "designation": "IPE 120",
+   "market_name_fa": "تیرآهن 12",
+   "h_mm": 120,
+   "b_mm": 64,
+   "tw_mm": 4.4,
+   "tf_mm": 6.3,
+   "r_mm": 7,
+   "area_cm2": 13.2,
+   "kg_per_m": 10.4
+  },
+  {
+   "designation": "IPE 140",
+   "market_name_fa": "تیرآهن 14",
+   "h_mm": 140,
+   "b_mm": 73,
+   "tw_mm": 4.7,
+   "tf_mm": 6.9,
+   "r_mm": 7,
+   "area_cm2": 16.4,
+   "kg_per_m": 12.9
+  },
+  {
+   "designation": "IPE 160",
+   "market_name_fa": "تیرآهن 16",
+   "h_mm": 160,
+   "b_mm": 82,
+   "tw_mm": 5,
+   "tf_mm": 7.4,
+   "r_mm": 9,
+   "area_cm2": 20.1,
+   "kg_per_m": 15.8
+  },
+  {
+   "designation": "IPE 180",
+   "market_name_fa": "تیرآهن 18",
+   "h_mm": 180,
+   "b_mm": 91,
+   "tw_mm": 5.3,
+   "tf_mm": 8,
+   "r_mm": 9,
+   "area_cm2": 23.9,
+   "kg_per_m": 18.8
+  },
+  {
+   "designation": "IPE 200",
+   "market_name_fa": "تیرآهن 20",
+   "h_mm": 200,
+   "b_mm": 100,
+   "tw_mm": 5.6,
+   "tf_mm": 8.5,
+   "r_mm": 12,
+   "area_cm2": 28.5,
+   "kg_per_m": 22.4
+  },
+  {
+   "designation": "IPE 220",
+   "market_name_fa": "تیرآهن 22",
+   "h_mm": 220,
+   "b_mm": 110,
+   "tw_mm": 5.9,
+   "tf_mm": 9.2,
+   "r_mm": 12,
+   "area_cm2": 33.4,
+   "kg_per_m": 26.2
+  },
+  {
+   "designation": "IPE 240",
+   "market_name_fa": "تیرآهن 24",
+   "h_mm": 240,
+   "b_mm": 120,
+   "tw_mm": 6.2,
+   "tf_mm": 9.8,
+   "r_mm": 15,
+   "area_cm2": 39.1,
+   "kg_per_m": 30.7
+  },
+  {
+   "designation": "IPE 270",
+   "market_name_fa": "تیرآهن 27",
+   "h_mm": 270,
+   "b_mm": 135,
+   "tw_mm": 6.6,
+   "tf_mm": 10.2,
+   "r_mm": 15,
+   "area_cm2": 45.9,
+   "kg_per_m": 36.1
+  },
+  {
+   "designation": "IPE 300",
+   "market_name_fa": "تیرآهن 30",
+   "h_mm": 300,
+   "b_mm": 150,
+   "tw_mm": 7.1,
+   "tf_mm": 10.7,
+   "r_mm": 15,
+   "area_cm2": 53.8,
+   "kg_per_m": 42.2
+  },
+  {
+   "designation": "IPE 330",
+   "market_name_fa": "تیرآهن 33",
+   "h_mm": 330,
+   "b_mm": 160,
+   "tw_mm": 7.5,
+   "tf_mm": 11.5,
+   "r_mm": 18,
+   "area_cm2": 62.6,
+   "kg_per_m": 49.1
+  },
+  {
+   "designation": "IPE 360",
+   "market_name_fa": "تیرآهن 36",
+   "h_mm": 360,
+   "b_mm": 170,
+   "tw_mm": 8,
+   "tf_mm": 12.7,
+   "r_mm": 18,
+   "area_cm2": 72.7,
+   "kg_per_m": 57.1
+  },
+  {
+   "designation": "IPE 400",
+   "market_name_fa": "تیرآهن 40",
+   "h_mm": 400,
+   "b_mm": 180,
+   "tw_mm": 8.6,
+   "tf_mm": 13.5,
+   "r_mm": 21,
+   "area_cm2": 84.5,
+   "kg_per_m": 66.3
+  },
+  {
+   "designation": "IPE 450",
+   "market_name_fa": "تیرآهن 45",
+   "h_mm": 450,
+   "b_mm": 190,
+   "tw_mm": 9.4,
+   "tf_mm": 14.6,
+   "r_mm": 21,
+   "area_cm2": 98.8,
+   "kg_per_m": 77.6
+  },
+  {
+   "designation": "IPE 500",
+   "market_name_fa": "تیرآهن 50",
+   "h_mm": 500,
+   "b_mm": 200,
+   "tw_mm": 10.2,
+   "tf_mm": 16,
+   "r_mm": 21,
+   "area_cm2": 115.5,
+   "kg_per_m": 90.7
+  },
+  {
+   "designation": "IPE 550",
+   "market_name_fa": "تیرآهن 55",
+   "h_mm": 550,
+   "b_mm": 210,
+   "tw_mm": 11.1,
+   "tf_mm": 17.2,
+   "r_mm": 24,
+   "area_cm2": 134.4,
+   "kg_per_m": 106
+  },
+  {
+   "designation": "IPE 600",
+   "market_name_fa": "تیرآهن 60",
+   "h_mm": 600,
+   "b_mm": 220,
+   "tw_mm": 12,
+   "tf_mm": 19,
+   "r_mm": 24,
+   "area_cm2": 156,
+   "kg_per_m": 122
+  }
+ ]
+}

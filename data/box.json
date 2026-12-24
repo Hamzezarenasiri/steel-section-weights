@@ -1,0 +1,785 @@
+{
+ "family": "box",
+ "name_fa": "قوطی",
+ "standard": "EN 10219 (cold formed, corner radii of EN 10219-2)",
+ "density_kg_m3": 7850,
+ "rows": [
+  {
+   "designation": "BOX 20x20 t=1",
+   "market_name_fa": "قوطی 20 در 20",
+   "t_mm": 1,
+   "area_cm2": 0.7342,
+   "kg_per_m": 0.576
+  },
+  {
+   "designation": "BOX 20x20 t=1.25",
+   "market_name_fa": "قوطی 20 در 20",
+   "t_mm": 1.25,
+   "area_cm2": 0.8973,
+   "kg_per_m": 0.704
+  },
+  {
+   "designation": "BOX 20x20 t=1.5",
+   "market_name_fa": "قوطی 20 در 20",
+   "t_mm": 1.5,
+   "area_cm2": 1.0521,
+   "kg_per_m": 0.826
+  },
+  {
+   "designation": "BOX 20x20 t=2",
+   "market_name_fa": "قوطی 20 در 20",
+   "t_mm": 2,
+   "area_cm2": 1.337,
+   "kg_per_m": 1.05
+  },
+  {
+   "designation": "BOX 30x30 t=1",
+   "market_name_fa": "قوطی 30 در 30",
+   "t_mm": 1,
+   "area_cm2": 1.1342,
+   "kg_per_m": 0.89
+  },
+  {
+   "designation": "BOX 30x30 t=1.25",
+   "market_name_fa": "قوطی 30 در 30",
+   "t_mm": 1.25,
+   "area_cm2": 1.3973,
+   "kg_per_m": 1.097
+  },
+  {
+   "designation": "BOX 30x30 t=1.5",
+   "market_name_fa": "قوطی 30 در 30",
+   "t_mm": 1.5,
+   "area_cm2": 1.6521,
+   "kg_per_m": 1.297
+  },
+  {
+   "designation": "BOX 30x30 t=2",
+   "market_name_fa": "قوطی 30 در 30",
+   "t_mm": 2,
+   "area_cm2": 2.137,
+   "kg_per_m": 1.678
+  },
+  {
+   "designation": "BOX 30x30 t=2.5",
+   "market_name_fa": "قوطی 30 در 30",
+   "t_mm": 2.5,
+   "area_cm2": 2.589,
+   "kg_per_m": 2.032
+  },
+  {
+   "designation": "BOX 40x40 t=1",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 1,
+   "area_cm2": 1.5342,
+   "kg_per_m": 1.204
+  },
+  {
+   "designation": "BOX 40x40 t=1.25",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 1.25,
+   "area_cm2": 1.8973,
+   "kg_per_m": 1.489
+  },
+  {
+   "designation": "BOX 40x40 t=1.5",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 1.5,
+   "area_cm2": 2.2521,
+   "kg_per_m": 1.768
+  },
+  {
+   "designation": "BOX 40x40 t=2",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 2,
+   "area_cm2": 2.937,
+   "kg_per_m": 2.306
+  },
+  {
+   "designation": "BOX 40x40 t=2.5",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 2.5,
+   "area_cm2": 3.589,
+   "kg_per_m": 2.817
+  },
+  {
+   "designation": "BOX 40x40 t=3",
+   "market_name_fa": "قوطی 40 در 40",
+   "t_mm": 3,
+   "area_cm2": 4.2082,
+   "kg_per_m": 3.303
+  },
+  {
+   "designation": "BOX 50x50 t=1.5",
+   "market_name_fa": "قوطی 50 در 50",
+   "t_mm": 1.5,
+   "area_cm2": 2.8521,
+   "kg_per_m": 2.239
+  },
+  {
+   "designation": "BOX 50x50 t=2",
+   "market_name_fa": "قوطی 50 در 50",
+   "t_mm": 2,
+   "area_cm2": 3.737,
+   "kg_per_m": 2.934
+  },
+  {
+   "designation": "BOX 50x50 t=2.5",
+   "market_name_fa": "قوطی 50 در 50",
+   "t_mm": 2.5,
+   "area_cm2": 4.589,
+   "kg_per_m": 3.602
+  },
+  {
+   "designation": "BOX 50x50 t=3",
+   "market_name_fa": "قوطی 50 در 50",
+   "t_mm": 3,
+   "area_cm2": 5.4082,
+   "kg_per_m": 4.245
+  },
+  {
+   "designation": "BOX 50x50 t=4",
+   "market_name_fa": "قوطی 50 در 50",
+   "t_mm": 4,
+   "area_cm2": 6.948,
+   "kg_per_m": 5.454
+  },
+  {
+   "designation": "BOX 60x60 t=1.5",
+   "market_name_fa": "قوطی 60 در 60",
+   "t_mm": 1.5,
+   "area_cm2": 3.4521,
+   "kg_per_m": 2.71
+  },
+  {
+   "designation": "BOX 60x60 t=2",
+   "market_name_fa": "قوطی 60 در 60",
+   "t_mm": 2,
+   "area_cm2": 4.537,
+   "kg_per_m": 3.562
+  },
+  {
+   "designation": "BOX 60x60 t=2.5",
+   "market_name_fa": "قوطی 60 در 60",
+   "t_mm": 2.5,
+   "area_cm2": 5.589,
+   "kg_per_m": 4.387
+  },
+  {
+   "designation": "BOX 60x60 t=3",
+   "market_name_fa": "قوطی 60 در 60",
+   "t_mm": 3,
+   "area_cm2": 6.6082,
+   "kg_per_m": 5.187
+  },
+  {
+   "designation": "BOX 60x60 t=4",
+   "market_name_fa": "قوطی 60 در 60",
+   "t_mm": 4,
+   "area_cm2": 8.548,
+   "kg_per_m": 6.71
+  },
+  {
+   "designation": "BOX 70x70 t=2",
+   "market_name_fa": "قوطی 70 در 70",
+   "t_mm": 2,
+   "area_cm2": 5.337,
+   "kg_per_m": 4.19
+  },
+  {
+   "designation": "BOX 70x70 t=2.5",
+   "market_name_fa": "قوطی 70 در 70",
+   "t_mm": 2.5,
+   "area_cm2": 6.589,
+   "kg_per_m": 5.172
+  },
+  {
+   "designation": "BOX 70x70 t=3",
+   "market_name_fa": "قوطی 70 در 70",
+   "t_mm": 3,
+   "area_cm2": 7.8082,
+   "kg_per_m": 6.129
+  },
+  {
+   "designation": "BOX 70x70 t=4",
+   "market_name_fa": "قوطی 70 در 70",
+   "t_mm": 4,
+   "area_cm2": 10.148,
+   "kg_per_m": 7.966
+  },
+  {
+   "designation": "BOX 70x70 t=5",
+   "market_name_fa": "قوطی 70 در 70",
+   "t_mm": 5,
+   "area_cm2": 12.3562,
+   "kg_per_m": 9.7
+  },
+  {
+   "designation": "BOX 80x80 t=2",
+   "market_name_fa": "قوطی 80 در 80",
+   "t_mm": 2,
+   "area_cm2": 6.137,
+   "kg_per_m": 4.818
+  },
+  {
+   "designation": "BOX 80x80 t=2.5",
+   "market_name_fa": "قوطی 80 در 80",
+   "t_mm": 2.5,
+   "area_cm2": 7.589,
+   "kg_per_m": 5.957
+  },
+  {
+   "designation": "BOX 80x80 t=3",
+   "market_name_fa": "قوطی 80 در 80",
+   "t_mm": 3,
+   "area_cm2": 9.0082,
+   "kg_per_m": 7.071
+  },
+  {
+   "designation": "BOX 80x80 t=4",
+   "market_name_fa": "قوطی 80 در 80",
+   "t_mm": 4,
+   "area_cm2": 11.748,
+   "kg_per_m": 9.222
+  },
+  {
+   "designation": "BOX 80x80 t=5",
+   "market_name_fa": "قوطی 80 در 80",
+   "t_mm": 5,
+   "area_cm2": 14.3562,
+   "kg_per_m": 11.27
+  },
+  {
+   "designation": "BOX 100x100 t=2",
+   "market_name_fa": "قوطی 100 در 100",
+   "t_mm": 2,
+   "area_cm2": 7.737,
+   "kg_per_m": 6.074
+  },
+  {
+   "designation": "BOX 100x100 t=3",
+   "market_name_fa": "قوطی 100 در 100",
+   "t_mm": 3,
+   "area_cm2": 11.4082,
+   "kg_per_m": 8.955
+  },
+  {
+   "designation": "BOX 100x100 t=4",
+   "market_name_fa": "قوطی 100 در 100",
+   "t_mm": 4,
+   "area_cm2": 14.948,
+   "kg_per_m": 11.734
+  },
+  {
+   "designation": "BOX 100x100 t=5",
+   "market_name_fa": "قوطی 100 در 100",
+   "t_mm": 5,
+   "area_cm2": 18.3562,
+   "kg_per_m": 14.41
+  },
+  {
+   "designation": "BOX 100x100 t=6",
+   "market_name_fa": "قوطی 100 در 100",
+   "t_mm": 6,
+   "area_cm2": 21.6329,
+   "kg_per_m": 16.982
+  },
+  {
+   "designation": "BOX 120x120 t=3",
+   "market_name_fa": "قوطی 120 در 120",
+   "t_mm": 3,
+   "area_cm2": 13.8082,
+   "kg_per_m": 10.839
+  },
+  {
+   "designation": "BOX 120x120 t=4",
+   "market_name_fa": "قوطی 120 در 120",
+   "t_mm": 4,
+   "area_cm2": 18.148,
+   "kg_per_m": 14.246
+  },
+  {
+   "designation": "BOX 120x120 t=5",
+   "market_name_fa": "قوطی 120 در 120",
+   "t_mm": 5,
+   "area_cm2": 22.3562,
+   "kg_per_m": 17.55
+  },
+  {
+   "designation": "BOX 120x120 t=6",
+   "market_name_fa": "قوطی 120 در 120",
+   "t_mm": 6,
+   "area_cm2": 26.4329,
+   "kg_per_m": 20.75
+  },
+  {
+   "designation": "BOX 120x120 t=8",
+   "market_name_fa": "قوطی 120 در 120",
+   "t_mm": 8,
+   "area_cm2": 33.6425,
+   "kg_per_m": 26.409
+  },
+  {
+   "designation": "BOX 150x150 t=3",
+   "market_name_fa": "قوطی 150 در 150",
+   "t_mm": 3,
+   "area_cm2": 17.4082,
+   "kg_per_m": 13.665
+  },
+  {
+   "designation": "BOX 150x150 t=4",
+   "market_name_fa": "قوطی 150 در 150",
+   "t_mm": 4,
+   "area_cm2": 22.948,
+   "kg_per_m": 18.014
+  },
+  {
+   "designation": "BOX 150x150 t=5",
+   "market_name_fa": "قوطی 150 در 150",
+   "t_mm": 5,
+   "area_cm2": 28.3562,
+   "kg_per_m": 22.26
+  },
+  {
+   "designation": "BOX 150x150 t=6",
+   "market_name_fa": "قوطی 150 در 150",
+   "t_mm": 6,
+   "area_cm2": 33.6329,
+   "kg_per_m": 26.402
+  },
+  {
+   "designation": "BOX 150x150 t=8",
+   "market_name_fa": "قوطی 150 در 150",
+   "t_mm": 8,
+   "area_cm2": 43.2425,
+   "kg_per_m": 33.945
+  },
+  {
+   "designation": "BOX 200x200 t=4",
+   "market_name_fa": "قوطی 200 در 200",
+   "t_mm": 4,
+   "area_cm2": 30.948,
+   "kg_per_m": 24.294
+  },
+  {
+   "designation": "BOX 200x200 t=5",
+   "market_name_fa": "قوطی 200 در 200",
+   "t_mm": 5,
+   "area_cm2": 38.3562,
+   "kg_per_m": 30.11
+  },
+  {
+   "designation": "BOX 200x200 t=6",
+   "market_name_fa": "قوطی 200 در 200",
+   "t_mm": 6,
+   "area_cm2": 45.6329,
+   "kg_per_m": 35.822
+  },
+  {
+   "designation": "BOX 200x200 t=8",
+   "market_name_fa": "قوطی 200 در 200",
+   "t_mm": 8,
+   "area_cm2": 59.2425,
+   "kg_per_m": 46.505
+  },
+  {
+   "designation": "BOX 200x200 t=10",
+   "market_name_fa": "قوطی 200 در 200",
+   "t_mm": 10,
+   "area_cm2": 72.5664,
+   "kg_per_m": 56.965
+  },
+  {
+   "designation": "BOX 40x20 t=1",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 1,
+   "area_cm2": 1.1342,
+   "kg_per_m": 0.89
+  },
+  {
+   "designation": "BOX 40x20 t=1.25",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 1.25,
+   "area_cm2": 1.3973,
+   "kg_per_m": 1.097
+  },
+  {
+   "designation": "BOX 40x20 t=1.5",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 1.5,
+   "area_cm2": 1.6521,
+   "kg_per_m": 1.297
+  },
+  {
+   "designation": "BOX 40x20 t=2",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 2,
+   "area_cm2": 2.137,
+   "kg_per_m": 1.678
+  },
+  {
+   "designation": "BOX 40x20 t=2.5",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 2.5,
+   "area_cm2": 2.589,
+   "kg_per_m": 2.032
+  },
+  {
+   "designation": "BOX 40x20 t=3",
+   "market_name_fa": "قوطی 40 در 20",
+   "t_mm": 3,
+   "area_cm2": 3.0082,
+   "kg_per_m": 2.361
+  },
+  {
+   "designation": "BOX 50x25 t=1.5",
+   "market_name_fa": "قوطی 50 در 25",
+   "t_mm": 1.5,
+   "area_cm2": 2.1021,
+   "kg_per_m": 1.65
+  },
+  {
+   "designation": "BOX 50x25 t=2",
+   "market_name_fa": "قوطی 50 در 25",
+   "t_mm": 2,
+   "area_cm2": 2.737,
+   "kg_per_m": 2.149
+  },
+  {
+   "designation": "BOX 50x25 t=2.5",
+   "market_name_fa": "قوطی 50 در 25",
+   "t_mm": 2.5,
+   "area_cm2": 3.339,
+   "kg_per_m": 2.621
+  },
+  {
+   "designation": "BOX 50x25 t=3",
+   "market_name_fa": "قوطی 50 در 25",
+   "t_mm": 3,
+   "area_cm2": 3.9082,
+   "kg_per_m": 3.068
+  },
+  {
+   "designation": "BOX 50x25 t=4",
+   "market_name_fa": "قوطی 50 در 25",
+   "t_mm": 4,
+   "area_cm2": 4.948,
+   "kg_per_m": 3.884
+  },
+  {
+   "designation": "BOX 50x30 t=1.5",
+   "market_name_fa": "قوطی 50 در 30",
+   "t_mm": 1.5,
+   "area_cm2": 2.2521,
+   "kg_per_m": 1.768
+  },
+  {
+   "designation": "BOX 50x30 t=2",
+   "market_name_fa": "قوطی 50 در 30",
+   "t_mm": 2,
+   "area_cm2": 2.937,
+   "kg_per_m": 2.306
+  },
+  {
+   "designation": "BOX 50x30 t=2.5",
+   "market_name_fa": "قوطی 50 در 30",
+   "t_mm": 2.5,
+   "area_cm2": 3.589,
+   "kg_per_m": 2.817
+  },
+  {
+   "designation": "BOX 50x30 t=3",
+   "market_name_fa": "قوطی 50 در 30",
+   "t_mm": 3,
+   "area_cm2": 4.2082,
+   "kg_per_m": 3.303
+  },
+  {
+   "designation": "BOX 50x30 t=4",
+   "market_name_fa": "قوطی 50 در 30",
+   "t_mm": 4,
+   "area_cm2": 5.348,
+   "kg_per_m": 4.198
+  },
+  {
+   "designation": "BOX 60x30 t=1.5",
+   "market_name_fa": "قوطی 60 در 30",
+   "t_mm": 1.5,
+   "area_cm2": 2.5521,
+   "kg_per_m": 2.003
+  },
+  {
+   "designation": "BOX 60x30 t=2",
+   "market_name_fa": "قوطی 60 در 30",
+   "t_mm": 2,
+   "area_cm2": 3.337,
+   "kg_per_m": 2.62
+  },
+  {
+   "designation": "BOX 60x30 t=2.5",
+   "market_name_fa": "قوطی 60 در 30",
+   "t_mm": 2.5,
+   "area_cm2": 4.089,
+   "kg_per_m": 3.21
+  },
+  {
+   "designation": "BOX 60x30 t=3",
+   "market_name_fa": "قوطی 60 در 30",
+   "t_mm": 3,
+   "area_cm2": 4.8082,
+   "kg_per_m": 3.774
+  },
+  {
+   "designation": "BOX 60x30 t=4",
+   "market_name_fa": "قوطی 60 در 30",
+   "t_mm": 4,
+   "area_cm2": 6.148,
+   "kg_per_m": 4.826
+  },
+  {
+   "designation": "BOX 60x40 t=1.5",
+   "market_name_fa": "قوطی 60 در 40",
+   "t_mm": 1.5,
+   "area_cm2": 2.8521,
+   "kg_per_m": 2.239
+  },
+  {
+   "designation": "BOX 60x40 t=2",
+   "market_name_fa": "قوطی 60 در 40",
+   "t_mm": 2,
+   "area_cm2": 3.737,
+   "kg_per_m": 2.934
+  },
+  {
+   "designation": "BOX 60x40 t=2.5",
+   "market_name_fa": "قوطی 60 در 40",
+   "t_mm": 2.5,
+   "area_cm2": 4.589,
+   "kg_per_m": 3.602
+  },
+  {
+   "designation": "BOX 60x40 t=3",
+   "market_name_fa": "قوطی 60 در 40",
+   "t_mm": 3,
+   "area_cm2": 5.4082,
+   "kg_per_m": 4.245
+  },
+  {
+   "designation": "BOX 60x40 t=4",
+   "market_name_fa": "قوطی 60 در 40",
+   "t_mm": 4,
+   "area_cm2": 6.948,
+   "kg_per_m": 5.454
+  },
+  {
+   "designation": "BOX 80x40 t=2",
+   "market_name_fa": "قوطی 80 در 40",
+   "t_mm": 2,
+   "area_cm2": 4.537,
+   "kg_per_m": 3.562
+  },
+  {
+   "designation": "BOX 80x40 t=2.5",
+   "market_name_fa": "قوطی 80 در 40",
+   "t_mm": 2.5,
+   "area_cm2": 5.589,
+   "kg_per_m": 4.387
+  },
+  {
+   "designation": "BOX 80x40 t=3",
+   "market_name_fa": "قوطی 80 در 40",
+   "t_mm": 3,
+   "area_cm2": 6.6082,
+   "kg_per_m": 5.187
+  },
+  {
+   "designation": "BOX 80x40 t=4",
+   "market_name_fa": "قوطی 80 در 40",
+   "t_mm": 4,
+   "area_cm2": 8.548,
+   "kg_per_m": 6.71
+  },
+  {
+   "designation": "BOX 80x40 t=5",
+   "market_name_fa": "قوطی 80 در 40",
+   "t_mm": 5,
+   "area_cm2": 10.3562,
+   "kg_per_m": 8.13
+  },
+  {
+   "designation": "BOX 100x50 t=2",
+   "market_name_fa": "قوطی 100 در 50",
+   "t_mm": 2,
+   "area_cm2": 5.737,
+   "kg_per_m": 4.504
+  },
+  {
+   "designation": "BOX 100x50 t=3",
+   "market_name_fa": "قوطی 100 در 50",
+   "t_mm": 3,
+   "area_cm2": 8.4082,
+   "kg_per_m": 6.6
+  },
+  {
+   "designation": "BOX 100x50 t=4",
+   "market_name_fa": "قوطی 100 در 50",
+   "t_mm": 4,
+   "area_cm2": 10.948,
+   "kg_per_m": 8.594
+  },
+  {
+   "designation": "BOX 100x50 t=5",
+   "market_name_fa": "قوطی 100 در 50",
+   "t_mm": 5,
+   "area_cm2": 13.3562,
+   "kg_per_m": 10.485
+  },
+  {
+   "designation": "BOX 100x50 t=6",
+   "market_name_fa": "قوطی 100 در 50",
+   "t_mm": 6,
+   "area_cm2": 15.6329,
+   "kg_per_m": 12.272
+  },
+  {
+   "designation": "BOX 120x60 t=3",
+   "market_name_fa": "قوطی 120 در 60",
+   "t_mm": 3,
+   "area_cm2": 10.2082,
+   "kg_per_m": 8.013
+  },
+  {
+   "designation": "BOX 120x60 t=4",
+   "market_name_fa": "قوطی 120 در 60",
+   "t_mm": 4,
+   "area_cm2": 13.348,
+   "kg_per_m": 10.478
+  },
+  {
+   "designation": "BOX 120x60 t=5",
+   "market_name_fa": "قوطی 120 در 60",
+   "t_mm": 5,
+   "area_cm2": 16.3562,
+   "kg_per_m": 12.84
+  },
+  {
+   "designation": "BOX 120x60 t=6",
+   "market_name_fa": "قوطی 120 در 60",
+   "t_mm": 6,
+   "area_cm2": 19.2329,
+   "kg_per_m": 15.098
+  },
+  {
+   "designation": "BOX 120x60 t=8",
+   "market_name_fa": "قوطی 120 در 60",
+   "t_mm": 8,
+   "area_cm2": 24.0425,
+   "kg_per_m": 18.873
+  },
+  {
+   "designation": "BOX 120x80 t=3",
+   "market_name_fa": "قوطی 120 در 80",
+   "t_mm": 3,
+   "area_cm2": 11.4082,
+   "kg_per_m": 8.955
+  },
+  {
+   "designation": "BOX 120x80 t=4",
+   "market_name_fa": "قوطی 120 در 80",
+   "t_mm": 4,
+   "area_cm2": 14.948,
+   "kg_per_m": 11.734
+  },
+  {
+   "designation": "BOX 120x80 t=5",
+   "market_name_fa": "قوطی 120 در 80",
+   "t_mm": 5,
+   "area_cm2": 18.3562,
+   "kg_per_m": 14.41
+  },
+  {
+   "designation": "BOX 120x80 t=6",
+   "market_name_fa": "قوطی 120 در 80",
+   "t_mm": 6,
+   "area_cm2": 21.6329,
+   "kg_per_m": 16.982
+  },
+  {
+   "designation": "BOX 120x80 t=8",
+   "market_name_fa": "قوطی 120 در 80",
+   "t_mm": 8,
+   "area_cm2": 27.2425,
+   "kg_per_m": 21.385
+  },
+  {
+   "designation": "BOX 150x100 t=3",
+   "market_name_fa": "قوطی 150 در 100",
+   "t_mm": 3,
+   "area_cm2": 14.4082,
+   "kg_per_m": 11.31
+  },
+  {
+   "designation": "BOX 150x100 t=4",
+   "market_name_fa": "قوطی 150 در 100",
+   "t_mm": 4,
+   "area_cm2": 18.948,
+   "kg_per_m": 14.874
+  },
+  {
+   "designation": "BOX 150x100 t=5",
+   "market_name_fa": "قوطی 150 در 100",
+   "t_mm": 5,
+   "area_cm2": 23.3562,
+   "kg_per_m": 18.335
+  },
+  {
+   "designation": "BOX 150x100 t=6",
+   "market_name_fa": "قوطی 150 در 100",
+   "t_mm": 6,
+   "area_cm2": 27.6329,
+   "kg_per_m": 21.692
+  },
+  {
+   "designation": "BOX 150x100 t=8",
+   "market_name_fa": "قوطی 150 در 100",
+   "t_mm": 8,
+   "area_cm2": 35.2425,
+   "kg_per_m": 27.665
+  },
+  {
+   "designation": "BOX 200x100 t=4",
+   "market_name_fa": "قوطی 200 در 100",
+   "t_mm": 4,
+   "area_cm2": 22.948,
+   "kg_per_m": 18.014
+  },
+  {
+   "designation": "BOX 200x100 t=5",
+   "market_name_fa": "قوطی 200 در 100",
+   "t_mm": 5,
+   "area_cm2": 28.3562,
+   "kg_per_m": 22.26
+  },
+  {
+   "designation": "BOX 200x100 t=6",
+   "market_name_fa": "قوطی 200 در 100",
+   "t_mm": 6,
+   "area_cm2": 33.6329,
+   "kg_per_m": 26.402
+  },
+  {
+   "designation": "BOX 200x100 t=8",
+   "market_name_fa": "قوطی 200 در 100",
+   "t_mm": 8,
+   "area_cm2": 43.2425,
+   "kg_per_m": 33.945
+  },
+  {
+   "designation": "BOX 200x100 t=10",
+   "market_name_fa": "قوطی 200 در 100",
+   "t_mm": 10,
+   "area_cm2": 52.5664,
+   "kg_per_m": 41.265
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "family": "hem",
+ "name_fa": "هاش HEM",
+ "standard": "EN 10365:2017",
+ "density_kg_m3": 7850,
+ "rows": [
+  {
+   "designation": "HE 100 M",
+   "market_name_fa": "IPBv 10",
+   "h_mm": 120,
+   "b_mm": 106,
+   "tw_mm": 12,
+   "tf_mm": 20,
+   "r_mm": 12,
+   "area_cm2": 53.2,
+   "kg_per_m": 41.8
+  },
+  {
+   "designation": "HE 120 M",
+   "market_name_fa": "IPBv 12",
+   "h_mm": 140,
+   "b_mm": 126,
+   "tw_mm": 12.5,
+   "tf_mm": 21,
+   "r_mm": 12,
+   "area_cm2": 66.4,
+   "kg_per_m": 52.1
+  },
+  {
+   "designation": "HE 140 M",
+   "market_name_fa": "IPBv 14",
+   "h_mm": 160,
+   "b_mm": 146,
+   "tw_mm": 13,
+   "tf_mm": 22,
+   "r_mm": 12,
+   "area_cm2": 80.6,
+   "kg_per_m": 63.2
+  },
+  {
+   "designation": "HE 160 M",
+   "market_name_fa": "IPBv 16",
+   "h_mm": 180,
+   "b_mm": 166,
+   "tw_mm": 14,
+   "tf_mm": 23,
+   "r_mm": 15,
+   "area_cm2": 97.1,
+   "kg_per_m": 76.2
+  },
+  {
+   "designation": "HE 180 M",
+   "market_name_fa": "IPBv 18",
+   "h_mm": 200,
+   "b_mm": 186,
+   "tw_mm": 14.5,
+   "tf_mm": 24,
+   "r_mm": 15,
+   "area_cm2": 113.3,
+   "kg_per_m": 88.9
+  },
+  {
+   "designation": "HE 200 M",
+   "market_name_fa": "IPBv 20",
+   "h_mm": 220,
+   "b_mm": 206,
+   "tw_mm": 15,
+   "tf_mm": 25,
+   "r_mm": 18,
+   "area_cm2": 131.3,
+   "kg_per_m": 103
+  },
+  {
+   "designation": "HE 220 M",
+   "market_name_fa": "IPBv 22",
+   "h_mm": 240,
+   "b_mm": 226,
+   "tw_mm": 15.5,
+   "tf_mm": 26,
+   "r_mm": 18,
+   "area_cm2": 149.4,
+   "kg_per_m": 117
+  },
+  {
+   "designation": "HE 240 M",
+   "market_name_fa": "IPBv 24",
+   "h_mm": 270,
+   "b_mm": 248,
+   "tw_mm": 18,
+   "tf_mm": 32,
+   "r_mm": 21,
+   "area_cm2": 199.6,
+   "kg_per_m": 157
+  },
+  {
+   "designation": "HE 260 M",
+   "market_name_fa": "IPBv 26",
+   "h_mm": 290,
+   "b_mm": 268,
+   "tw_mm": 18,
+   "tf_mm": 32.5,
+   "r_mm": 24,
+   "area_cm2": 219.6,
+   "kg_per_m": 172
+  },
+  {
+   "designation": "HE 280 M",
+   "market_name_fa": "IPBv 28",
+   "h_mm": 310,
+   "b_mm": 288,
+   "tw_mm": 18.5,
+   "tf_mm": 33,
+   "r_mm": 24,
+   "area_cm2": 240.2,
+   "kg_per_m": 189
+  },
+  {
+   "designation": "HE 300 M",
+   "market_name_fa": "IPBv 30",
+   "h_mm": 340,
+   "b_mm": 310,
+   "tw_mm": 21,
+   "tf_mm": 39,
+   "r_mm": 27,
+   "area_cm2": 303.1,
+   "kg_per_m": 238
+  },
+  {
+   "designation": "HE 320 M",
+   "market_name_fa": "IPBv 32",
+   "h_mm": 359,
+   "b_mm": 309,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 312,
+   "kg_per_m": 245
+  },
+  {
+   "designation": "HE 340 M",
+   "market_name_fa": "IPBv 34",
+   "h_mm": 377,
+   "b_mm": 309,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 315.8,
+   "kg_per_m": 248
+  },
+  {
+   "designation": "HE 360 M",
+   "market_name_fa": "IPBv 36",
+   "h_mm": 395,
+   "b_mm": 308,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 318.8,
+   "kg_per_m": 250
+  },
+  {
+   "designation": "HE 400 M",
+   "market_name_fa": "IPBv 40",
+   "h_mm": 432,
+   "b_mm": 307,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 325.8,
+   "kg_per_m": 256
+  },
+  {
+   "designation": "HE 450 M",
+   "market_name_fa": "IPBv 45",
+   "h_mm": 478,
+   "b_mm": 307,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 335.4,
+   "kg_per_m": 263
+  },
+  {
+   "designation": "HE 500 M",
+   "market_name_fa": "IPBv 50",
+   "h_mm": 524,
+   "b_mm": 306,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 344.3,
+   "kg_per_m": 270
+  },
+  {
+   "designation": "HE 550 M",
+   "market_name_fa": "IPBv 55",
+   "h_mm": 572,
+   "b_mm": 306,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 354.4,
+   "kg_per_m": 278
+  },
+  {
+   "designation": "HE 600 M",
+   "market_name_fa": "IPBv 60",
+   "h_mm": 620,
+   "b_mm": 305,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 363.7,
+   "kg_per_m": 285
+  },
+  {
+   "designation": "HE 650 M",
+   "market_name_fa": "IPBv 65",
+   "h_mm": 668,
+   "b_mm": 305,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 373.7,
+   "kg_per_m": 293
+  },
+  {
+   "designation": "HE 700 M",
+   "market_name_fa": "IPBv 70",
+   "h_mm": 716,
+   "b_mm": 304,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 27,
+   "area_cm2": 383,
+   "kg_per_m": 301
+  },
+  {
+   "designation": "HE 800 M",
+   "market_name_fa": "IPBv 80",
+   "h_mm": 814,
+   "b_mm": 303,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 30,
+   "area_cm2": 404.3,
+   "kg_per_m": 317
+  },
+  {
+   "designation": "HE 900 M",
+   "market_name_fa": "IPBv 90",
+   "h_mm": 910,
+   "b_mm": 302,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 30,
+   "area_cm2": 423.6,
+   "kg_per_m": 333
+  },
+  {
+   "designation": "HE 1000 M",
+   "market_name_fa": "IPBv 100",
+   "h_mm": 1008,
+   "b_mm": 302,
+   "tw_mm": 21,
+   "tf_mm": 40,
+   "r_mm": 30,
+   "area_cm2": 444.2,
+   "kg_per_m": 349
+  }
+ ]
+}
